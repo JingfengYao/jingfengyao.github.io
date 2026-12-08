@@ -1,6 +1,6 @@
 {
   "stars": {
-    "hustvl/LightningDiT": 1561,
+    "hustvl/LightningDiT": 1560,
     "hustvl/ViTMatte": 575,
     "MiniMax-AI/VTP": 508,
     "hustvl/DiffusionVL": 168,
@@ -10,6 +10,6 @@
     "hustvl/Matte-Anything": 598,
     "hustvl/LKCell": 48
   },
-  "totalStars": 3742,
-  "date": "2026-12-07"
+  "totalStars": 3741,
+  "date": "2026-12-08"
 }
