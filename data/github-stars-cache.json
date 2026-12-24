@@ -2,7 +2,7 @@
   "stars": {
     "hustvl/LightningDiT": 1560,
     "hustvl/ViTMatte": 577,
-    "MiniMax-AI/VTP": 509,
+    "MiniMax-AI/VTP": 510,
     "hustvl/DiffusionVL": 169,
     "ZrH42/UniX": 31,
     "hustvl/Turbo-VAED": 146,
@@ -10,6 +10,6 @@
     "hustvl/Matte-Anything": 596,
     "hustvl/LKCell": 48
   },
-  "totalStars": 3743,
-  "date": "2026-12-23"
+  "totalStars": 3744,
+  "date": "2026-12-24"
 }
